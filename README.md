@@ -655,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/sarthakpdt/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sarthakpdt/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences](https://github.com/sarthakpdt/Leetcode/tree/master/3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences) |
+| [3463-check-if-digits-are-equal-in-string-after-operations-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3463-check-if-digits-are-equal-in-string-after-operations-ii) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/sarthakpdt/Leetcode/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sarthakpdt/Leetcode/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -1064,6 +1065,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/sarthakpdt/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3361-shift-distance-between-two-strings](https://github.com/sarthakpdt/Leetcode/tree/master/3361-shift-distance-between-two-strings) |
+| [3463-check-if-digits-are-equal-in-string-after-operations-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3463-check-if-digits-are-equal-in-string-after-operations-ii) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/sarthakpdt/Leetcode/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/sarthakpdt/Leetcode/tree/master/3499-maximize-active-section-with-trade-i) |
@@ -1971,6 +1973,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/sarthakpdt/Leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sarthakpdt/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3463-check-if-digits-are-equal-in-string-after-operations-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3463-check-if-digits-are-equal-in-string-after-operations-ii) |
 | [3589-count-prime-gap-balanced-subarrays](https://github.com/sarthakpdt/Leetcode/tree/master/3589-count-prime-gap-balanced-subarrays) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/sarthakpdt/Leetcode/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/sarthakpdt/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -2088,6 +2091,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/sarthakpdt/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/sarthakpdt/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences](https://github.com/sarthakpdt/Leetcode/tree/master/3428-maximum-and-minimum-sums-of-at-most-size-k-subsequences) |
+| [3463-check-if-digits-are-equal-in-string-after-operations-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3463-check-if-digits-are-equal-in-string-after-operations-ii) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Game Theory
 |  |
