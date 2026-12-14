@@ -448,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3804-number-of-centered-subarrays](https://github.com/sarthakpdt/Leetcode/tree/master/3804-number-of-centered-subarrays) |
 | [3934-smallest-unique-subarray](https://github.com/sarthakpdt/Leetcode/tree/master/3934-smallest-unique-subarray) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/sarthakpdt/Leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
+| [4104-count-valid-substrings-ii](https://github.com/sarthakpdt/Leetcode/tree/master/4104-count-valid-substrings-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -1102,6 +1103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/sarthakpdt/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sarthakpdt/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/sarthakpdt/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
+| [4104-count-valid-substrings-ii](https://github.com/sarthakpdt/Leetcode/tree/master/4104-count-valid-substrings-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -1697,6 +1699,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3886-sum-of-sortable-integers](https://github.com/sarthakpdt/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/sarthakpdt/Leetcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 | [4035-maximum-valid-split-positions-i](https://github.com/sarthakpdt/Leetcode/tree/master/4035-maximum-valid-split-positions-i) |
+| [4104-count-valid-substrings-ii](https://github.com/sarthakpdt/Leetcode/tree/master/4104-count-valid-substrings-ii) |
 ## Binary Search
 |  |
 | ------- |
