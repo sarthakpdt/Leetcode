@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3312-sorted-gcd-pair-queries](https://github.com/sarthakpdt/Leetcode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3316-find-maximum-removals-from-source-string](https://github.com/sarthakpdt/Leetcode/tree/master/3316-find-maximum-removals-from-source-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/sarthakpdt/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3412-find-mirror-score-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3412-find-mirror-score-of-a-string) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sarthakpdt/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sarthakpdt/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3488-closest-equal-element-queries](https://github.com/sarthakpdt/Leetcode/tree/master/3488-closest-equal-element-queries) |
@@ -811,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/sarthakpdt/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [2865-beautiful-towers-i](https://github.com/sarthakpdt/Leetcode/tree/master/2865-beautiful-towers-i) |
 | [3174-clear-digits](https://github.com/sarthakpdt/Leetcode/tree/master/3174-clear-digits) |
+| [3412-find-mirror-score-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3412-find-mirror-score-of-a-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/sarthakpdt/Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sarthakpdt/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3676-count-bowl-subarrays](https://github.com/sarthakpdt/Leetcode/tree/master/3676-count-bowl-subarrays) |
@@ -1086,6 +1088,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/sarthakpdt/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3361-shift-distance-between-two-strings](https://github.com/sarthakpdt/Leetcode/tree/master/3361-shift-distance-between-two-strings) |
+| [3412-find-mirror-score-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3412-find-mirror-score-of-a-string) |
 | [3463-check-if-digits-are-equal-in-string-after-operations-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3463-check-if-digits-are-equal-in-string-after-operations-ii) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/sarthakpdt/Leetcode/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
@@ -1413,6 +1416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3222-find-the-winning-player-in-coin-game](https://github.com/sarthakpdt/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/sarthakpdt/Leetcode/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/sarthakpdt/Leetcode/tree/master/3379-transformed-array) |
+| [3412-find-mirror-score-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3412-find-mirror-score-of-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/sarthakpdt/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/sarthakpdt/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sarthakpdt/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
