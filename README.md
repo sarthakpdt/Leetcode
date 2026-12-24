@@ -652,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/sarthakpdt/Leetcode/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/sarthakpdt/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/sarthakpdt/Leetcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/sarthakpdt/Leetcode/tree/master/0319-bulb-switcher) |
 | [0372-super-pow](https://github.com/sarthakpdt/Leetcode/tree/master/0372-super-pow) |
 | [0396-rotate-function](https://github.com/sarthakpdt/Leetcode/tree/master/0396-rotate-function) |
 | [0445-add-two-numbers-ii](https://github.com/sarthakpdt/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -2387,6 +2388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/sarthakpdt/Leetcode/tree/master/0319-bulb-switcher) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/sarthakpdt/Leetcode/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Euler's Totient Function
 |  |
