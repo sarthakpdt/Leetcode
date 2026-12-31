@@ -4,8 +4,9 @@ class Solution(object):
         :type edges: List[List[int]]
         :rtype: int
         """
-        if (edges[0][0]==edges[1][0] or edges[0][0]==edges[1][1]):
-            return edges[0][0]
+        a,b=edges[0]
+        if a in edges[1]:
+            return a
         else:
-            return edges[0][1]
+            return b
         
